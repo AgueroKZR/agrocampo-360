@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 48 29% 97%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --primary: 150 55% 27%;
+  --primary-foreground: 0 0% 100%;
+  --muted: 145 18% 92%;
+  --muted-foreground: 215 16% 43%;
+  --accent: 45 82% 56%;
+  --accent-foreground: 38 36% 13%;
+  --border: 214 20% 88%;
+  --input: 214 20% 88%;
+  --ring: 150 55% 27%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(246, 248, 243, 0.94), rgba(246, 248, 243, 1)),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1920&auto=format&fit=crop");
+  background-attachment: fixed;
+  color: hsl(var(--foreground));
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
